@@ -1,0 +1,18 @@
+body {
+    overflow: hidden;
+}
+
+.heart{
+    animation-name: up-motion ;   
+    animation-iteration-count: 1;
+    animation-timing-function: linear; 
+    position: absolute;
+    font-size: 9rem;
+    animation-fill-mode: forwards;
+}
+
+@keyframes up-motion{
+   100% {
+        top: -300px;
+   }
+}
